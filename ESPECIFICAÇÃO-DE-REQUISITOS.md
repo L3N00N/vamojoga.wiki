@@ -1,1 +1,0 @@
-Dar um analisada se vale a pena colocar ou nao  
