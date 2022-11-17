@@ -1,4 +1,4 @@
-**Os requisitos não funcionais serão: **
+**Os requisitos não funcionais serão:**
 
 Linguagem - Usaremos para desenvolver o Javascript ou Python e HTML.
 
