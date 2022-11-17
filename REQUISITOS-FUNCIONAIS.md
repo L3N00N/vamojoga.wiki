@@ -1,21 +1,28 @@
 Login - Fazer o seu login na plataforma se já tiver. 
-**Prioridade:**
+
+**Prioridade:** 
 
 Cadastro de Usuário - Fazer seu cadastro pela primeira vez. 
+
 **Prioridade:**
 
 Tela de buscas - Buscar jogos que te interessem.
+
 **Prioridade:**
 
 Incluir/alterar/excluir informações - Opção para mexer no seu perfil e deixar do jeito que ficar melhor para o usuário. 
+
 **Prioridades:**
 
 Lista de jogos favoritos - Lista para colocar os seus jogos favoritos.
+
 **Prioridades:**
 
 Chat Online - Área onde as pessoas se conectam para conversar.
+
 **Prioridades:**
 
-Seguir ou adicionar pessoas - Capacidade de poder 
+Seguir ou adicionar pessoas - Capacidade de poder seguir ou adicionar pessoas que você conheceu em algum grupo.
+ 
 **Prioridade:**
 
