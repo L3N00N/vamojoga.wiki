@@ -1,1 +1,3 @@
-as
+É proposto uma plataforma de comunicação, que vai te ajudar a procurar pessoas para jogar junto com você podendo fazer novos amigos, aumentando a comunidade de
+jogos eletrônicos e você não precisando mais jogar sozinho seus jogos favoritos. O usuário se cadastra no site, responde perguntas para sabermos qual é seus jogos favoritos 
+e filtrando para achar pessoas que joguem o mesmo jogo que você para poderem jogar juntos.
