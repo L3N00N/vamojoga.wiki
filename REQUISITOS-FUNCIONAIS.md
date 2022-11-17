@@ -1,18 +1,18 @@
 Login - Fazer o seu login na plataforma se já tiver. 
 
-**Prioridade:** Importante 
+**Prioridade:** Essencial
 
 Cadastro de Usuário - Fazer seu cadastro pela primeira vez. 
 
-**Prioridade:** Importante 
+**Prioridade:** Essencial 
 
 Tela de buscas - Buscar jogos que te interessem.
 
-**Prioridade:** Essencial
+**Prioridade:** Importante 
 
 Incluir/alterar/excluir informações - Opção para mexer no seu perfil e deixar do jeito que ficar melhor para o usuário. 
 
-**Prioridades:** Essencial
+**Prioridades:** Desejável  
 
 Lista de jogos favoritos - Lista para colocar os seus jogos favoritos.
 
