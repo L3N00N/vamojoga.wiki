@@ -20,9 +20,9 @@ Lista de jogos favoritos - Lista para colocar os seus jogos favoritos.
 
 Chat Online - Área onde as pessoas se conectam para conversar.
 
-**Prioridades:** Importante 
+**Prioridades:** Essencial  
 
 Seguir ou adicionar pessoas - Capacidade de poder seguir ou adicionar pessoas que você conheceu em algum grupo.
  
-**Prioridade:** Desejável 
+**Prioridade:** Importante  
 
