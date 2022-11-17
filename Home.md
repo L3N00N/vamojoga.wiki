@@ -1,1 +1,1 @@
-Welcome to the vamojoga wiki, onde vamos falar um pouco sobre o nosso trabalho!
+Welcome to the vamojoga wiki, where we will talk a little about our work!
