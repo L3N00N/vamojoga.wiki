@@ -1,1 +1,3 @@
-Requisitos
+**Essencial:** 
+**Importante:**
+**Desejável:**
