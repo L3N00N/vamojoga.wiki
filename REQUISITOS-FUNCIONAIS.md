@@ -16,13 +16,13 @@ Incluir/alterar/excluir informações - Opção para mexer no seu perfil e deixa
 
 Lista de jogos favoritos - Lista para colocar os seus jogos favoritos.
 
-**Prioridades:**
+**Prioridades:** Desejável
 
 Chat Online - Área onde as pessoas se conectam para conversar.
 
-**Prioridades:**
+**Prioridades:** Importante 
 
 Seguir ou adicionar pessoas - Capacidade de poder seguir ou adicionar pessoas que você conheceu em algum grupo.
  
-**Prioridade:**
+**Prioridade:** Desejável 
 
